@@ -18,6 +18,13 @@ Steps:
 
 5) Save and create a input file with list of words and then run the wordcount program. This gives the output in output directory in key value pairs 
 
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/wordcount.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/input1.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/output1%20new.JPG)
+
+
 ### Question 2:
 
 Counting the frequency of odd number and even numbers in the given input with MapReduce algorithm
@@ -34,3 +41,17 @@ Steps:
 
 5) Save and create a input file with list of numbers and then run the EvenOddprogram. This gives the output in output directory in key value pairs.
 
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/evenodd.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/input2.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/output2.JPG)
+
+
+### Question 3:
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/ques3.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/ques3%20input.JPG)
+
+![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/ICP2/Documentation/ques3%20output.JPG)

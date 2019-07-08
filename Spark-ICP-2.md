@@ -12,9 +12,15 @@
 
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/2.PNG)
 
+Output:
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/3.PNG)
 
+### Question 2: BFS
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/4.PNG)
+
+Output:
 
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/5.PNG)
 

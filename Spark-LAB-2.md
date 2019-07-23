@@ -7,12 +7,27 @@ Implementation of Hadoop map reduce algorithm to find facebook common friends an
 Create spark configuration to perform the jobs and also as we are running the application in local mode I am setting the master to local
 
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/1.PNG)
+
+Output
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/2.PNG)
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/3.PNG)
+
+Second Question:  Spark DataFrames on FIFA Dataset
+Sparksession is created using builder. If session already exists we just get the session or else we create a new session.
+Create dataframes using structtype
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/4.PNG)
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/5.PNG)
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/6.PNG)
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/7.PNG)
+
+Output
+
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/8.PNG)
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/9.PNG)
 ![](https://github.com/AnushaPalla/Big-Data-Programming/blob/master/Spark/LAB/Documentation/10.PNG)
